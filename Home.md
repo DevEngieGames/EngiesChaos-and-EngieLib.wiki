@@ -1,2 +1,12 @@
-Welcome to the RE:All About Engie wiki!
-This is currently in development so please wait and check later!
+# Welcome to the RE:All About Engie wiki!
+## Working pages.
+- ### None
+## Pages in progress.
+- ### None
+Note: I don't got time to start this right now.
+## Planned pages.
+- ### Mobs
+- ### Food
+- ### Tools
+- ### Weapons
+- ### Essences
