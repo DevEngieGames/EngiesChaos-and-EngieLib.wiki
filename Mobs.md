@@ -1,4 +1,4 @@
-# Welcome to the mods page of the RE:AAE wiki!
+# Welcome to the mobs page of the RE:AAE wiki!
 ## Mobs:
 - ### Engie
 - ### Mad Engie
