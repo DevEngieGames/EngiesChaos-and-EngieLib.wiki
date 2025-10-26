@@ -2,10 +2,9 @@
 ## Working pages.
 - ### None
 ## Pages in progress.
-- ### None
+- ### Mobs
 Note: I don't got time to start this right now.
 ## Planned pages.
-- ### Mobs
 - ### Food
 - ### Tools
 - ### Weapons
