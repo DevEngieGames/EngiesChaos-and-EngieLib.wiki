@@ -1,10 +1,7 @@
-# RE:All About Engie Wiki
-## Working pages.
-- ### None
-## W.I.P.
-- ### [Mobs](https://github.com/DevEngieGames/RE-AllAboutEngie-and-EngieLib/wiki/Mobs)
-## Planned.
-- ### Food
-- ### Tools
-- ### Weapons
-- ### Essences
+# Socials.
+## You don't have to join the discord, follow, or donate, I don't really care:
+- ### Discord: [Engie's Chaos Cartel](https://discord.gg/8YtsB8DBTw)
+- ### Patreon(Donations): [EngieGames](https://www.patreon.com/EngieGames)
+- ### Twitch: [EngieGames](https://www.twitch.tv/engiegames)
+- ### Minecraft: [xEngie{Current}](https://namemc.com/profile/xEngie), [EngieGamesOnTTV{Old}](https://namemc.com/profile/EngieGamesOnTTV)
+- ### Modrinth: [EngieGames](https://modrinth.com/user/EngieGames)
