@@ -1,4 +1,4 @@
-# Welcome to the mobs page of the RE:AAE wiki!
+# Welcome to the Mobs page of the RE:All About Engie wiki!
 ## Mobs:
 - ### Engie
 - ### Mad Engie
@@ -7,9 +7,13 @@
 - ### Outraged Engie
 - ### Biblically Accurate Engie
 - ### Monstrosity Engie
+- ### Mindscape Engie
+- ### Wormhole Engie
+- ### Shadow Shark Engie
 - ### DoomsDay
-- ### Super Doomsday
+- ### Super DoomsDay
 - ### The End
 - ### EngieGames
-- ### Mindscape Engie
 - ### The Real EngieGames
+- ### Sharko
+- ### Shadow Shark Engie
