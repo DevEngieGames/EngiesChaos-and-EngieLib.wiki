@@ -3,7 +3,7 @@
 - ### None
 ## W.I.P.
 <details>
--### <summary>[Mobs](https://github.com/DevEngieGames/RE-AllAboutEngie-and-EngieLib/wiki/Mobs)</summary>
+- ### <summary>[Mobs](https://github.com/DevEngieGames/RE-AllAboutEngie-and-EngieLib/wiki/Mobs)</summary>
 - ### Engie
  - ### Mad Engie
  - ### Angry Engie
