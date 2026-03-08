@@ -5,3 +5,4 @@
 - ### Twitch: [EngieGames](https://www.twitch.tv/engiegames)
 - ### Minecraft: [xEngie{Current}](https://namemc.com/profile/xEngie), [EngieGamesOnTTV{Old}](https://namemc.com/profile/EngieGamesOnTTV)
 - ### Modrinth: [EngieGames](https://modrinth.com/user/EngieGames)
+- ### CurseForge: [EngieGames](https://www.curseforge.com/members/engiegames)
