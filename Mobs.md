@@ -7,6 +7,7 @@
 - ### Outraged Engie
 - ### Biblically Accurate Engie
 - ### Monstrosity Engie
+- ### Hostile Engie
 - ### DoomsDay
 - ### Super DoomsDay
 - ### The End
