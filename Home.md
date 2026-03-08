@@ -1,4 +1,4 @@
-# Welcome to the RE:All About Engie wiki!
+# Welcome to the Engie's Chaos wiki!
 ## Working pages.
 - ### None
 ## Pages in progress.
@@ -8,3 +8,6 @@
 - ### Tools
 - ### Weapons
 - ### Essences
+- ### Blocks
+- ### Commands
+- ### GameRules
