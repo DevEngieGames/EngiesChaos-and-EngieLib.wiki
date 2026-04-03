@@ -7,6 +7,6 @@ One of the most basic mobs in the mod, comes in 3 different variants. An Engie i
 Developer Note: The Engie Gem drop is intentional, nobody that I know who plays Engie's Chaos knows it exists.
 ## In game screenshots.
 ### Regular
-
+<img width="480" height="270" alt="2026-04-08_10 31 15" src="https://github.com/user-attachments/assets/5e37175b-c921-46c0-8dcb-d4c98ae8285f" />
 
 ### April fools week 2026.
