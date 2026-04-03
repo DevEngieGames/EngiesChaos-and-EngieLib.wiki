@@ -3,7 +3,7 @@ Sharkos are a 1 block tall creature that can be tamed. Sharkos come in multiple 
 
 ## In game screenshots.
 ### Regular
-(This was taken during testing phase of one of the versions hence the Dev Mode prompt.)
+Note: This was taken during testing phase of one of the versions hence the Dev Mode prompt.
 
 <img width="480" height="270" alt="2026-03-17_19 51 58" src="https://github.com/user-attachments/assets/17ccf4fe-c175-446d-a344-de140893177d" />
 
