@@ -10,3 +10,4 @@ Developer Note: The Engie Gem drop is intentional, nobody that I know who plays 
 <img width="480" height="270" alt="2026-04-08_10 31 15" src="https://github.com/user-attachments/assets/5e37175b-c921-46c0-8dcb-d4c98ae8285f" />
 
 ### April fools week 2026.
+<img width="480" height="270" alt="2026-04-03_10 35 24" src="https://github.com/user-attachments/assets/6d7647f4-181d-49c8-acae-cbeecd3ffbf9" />
