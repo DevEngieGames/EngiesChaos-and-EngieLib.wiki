@@ -1,7 +1,7 @@
 # Welcome to the Mobs page of the Engie's Chaos wiki!
 ## Mobs:
 - ### [Engie](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Engie)
-- ### Sharko
+- ### [Sharko](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Sharkos)
 - ### Mad Engie
 - ### Angry Engie
 - ### Enraged Engie
