@@ -3,10 +3,10 @@ Angry Engie's are a hostile mob that can be found mainly in the overworld when n
 
 ## In game screenshots.
 ### Normal
-<img width="480" height="270" alt="2026-03-31_09 23 16" src="https://github.com/user-attachments/assets/937da08b-694b-4710-b7e1-f351688b9898" />
+<img width="480" height="270" alt="2026-04-08_09 42 05" src="https://github.com/user-attachments/assets/856c756f-5195-41c4-abfb-ed6174ba5048" />
 
 ### April Fools week 2026
-(TBA)
+<img width="480" height="270" alt="2026-04-04_09 40 40" src="https://github.com/user-attachments/assets/3002b1fd-1209-40b7-82c2-9ea2832ed892" />
 
 ### Cold Seasoned
 (TBA)
