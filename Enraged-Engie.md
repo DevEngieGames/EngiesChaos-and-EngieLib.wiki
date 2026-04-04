@@ -8,8 +8,5 @@ Enraged Engie's are a hostile mob that can be found mainly in the overworld when
 ### April Fools week 2026
 <img width="480" height="270" alt="2026-04-04_09 44 32" src="https://github.com/user-attachments/assets/ddaa6f98-ee19-4a32-852b-07bcbfb93e5e" />
 
-### Cold Seasoned
-(TBA)
-
 ## Notes:
 1. The equation for Enraged Engie's HP is 300 x (2.5 x [Mob Difficulty]), Nightmare equation is (300 x 2) x (2.5 x [Mob Difficulty]), Insanity equation is (300 x 3) x (2.5 x [Mob Difficulty])
