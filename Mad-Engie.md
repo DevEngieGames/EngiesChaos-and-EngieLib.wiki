@@ -3,10 +3,10 @@ Mad Engie's are a hostile mob that can be found mainly in the overworld when not
 
 ## In game screenshots.
 ### Normal
-<img width="480" height="270" alt="2026-03-31_09 16 58" src="https://github.com/user-attachments/assets/cf9c34ec-2596-4121-b9c7-f386feb7c9e7" />
+<img width="480" height="270" alt="2026-04-08_09 38 34" src="https://github.com/user-attachments/assets/b1ab060a-8450-4c1b-b168-198dd36214e4" />
 
 ### April Fools week 2026
-<img width="480" height="270" alt="2026-04-04_09 13 16" src="https://github.com/user-attachments/assets/cb9503ed-2e22-4404-b24c-1a64fe0e3bf5" />
+<img width="480" height="270" alt="2026-04-04_09 37 12" src="https://github.com/user-attachments/assets/05796120-e412-4be6-aba8-32ec89bf6e67" />
 
 ### Cold Seasoned
 (TBA)
