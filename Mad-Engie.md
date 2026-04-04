@@ -9,4 +9,4 @@ Mad Engie's are a hostile mob that can be found mainly in the overworld when not
 <img width="480" height="270" alt="2026-04-04_09 13 16" src="https://github.com/user-attachments/assets/cb9503ed-2e22-4404-b24c-1a64fe0e3bf5" />
 
 ## Notes:
-1. The equation for mob HP is [Mob HP] * (2.5 * [Mob Difficulty]), Nightmares equation is ([Mob HP]*2) * (2.5 * [Mob Difficulty]), Insanitys equation is ([Mob HP]*3) * (2.5 * [Mob Difficulty])
+1. The equation for Mob HP is [Mob HP] * (2.5 * [Mob Difficulty]), Nightmares equation is ([Mob HP]*2) * (2.5 * [Mob Difficulty]), Insanitys equation is ([Mob HP]*3) * (2.5 * [Mob Difficulty])
