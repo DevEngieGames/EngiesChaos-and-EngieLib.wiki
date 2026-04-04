@@ -22,4 +22,4 @@ Biblically Accurate Engie's are a hostile mob that can be found mainly in the ov
 
 ## Notes:
 1. The equation for Biblically Accurate Engie's attack damage is 75 x (2.5 x [Mob Difficulty])
-2. The Hostile Biblically Accurate Engie's DO NOT increase attack damage dependent on difficulty. Rather they increase their HP dependent on difficulty.
+2. The Hostile Biblically Accurate Engie's DO NOT increase attack damage dependent on difficulty. Rather they increase their HP dependent on difficulty. The equation for Hostile Biblically Accurate Engie's HP is 600 x (2.5 x [Mob Difficulty]), Nightmare equation is (600 x 2) x (2.5 x [Mob Difficulty]), Insanity equation is (600 x 3) x (2.5 x [Mob Difficulty])
