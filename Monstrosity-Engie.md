@@ -8,6 +8,5 @@ Monstrosity Engie's are a hostile mob that can be found mainly in the Overworld 
 ### April Fools week 2026
 (TBA)
 
-
 ## Notes:
 1. The equation for Outraged Engie's HP is 450 x (2.5 x [Mob Difficulty]), Nightmare equation is (450 x 2) x (2.5 x [Mob Difficulty]), Insanity equation is (450 x 3) x (2.5 x [Mob Difficulty])
