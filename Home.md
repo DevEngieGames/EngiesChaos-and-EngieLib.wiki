@@ -1,8 +1,8 @@
 # Welcome to the Engie's Chaos wiki!
 ## Working pages.
-- ### None
-## Pages in progress.
 - ### [Mobs](https://github.com/DevEngieGames/RE-AllAboutEngie-and-EngieLib/wiki/Mobs)
+## Pages in progress.
+- ### None
 ## Planned pages.
 - ### Food
 - ### Tools
