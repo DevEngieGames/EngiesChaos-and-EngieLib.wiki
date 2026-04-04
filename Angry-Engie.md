@@ -12,4 +12,4 @@ Angry Engie's are a hostile mob that can be found mainly in the overworld when n
 (TBA)
 
 ## Notes:
-1. The equation for Angry Engie's HP is 200 * (2.5 * [Mob Difficulty]), Nightmares equation is (200*2) * (2.5 * [Mob Difficulty]), Insanitys equation is (200*3) * (2.5 * [Mob Difficulty])
+1. The equation for Angry Engie's HP is 200 * (2.5 * [Mob Difficulty]), Nightmare equation is (200*2) * (2.5 * [Mob Difficulty]), Insanity equation is (200*3) * (2.5 * [Mob Difficulty])
