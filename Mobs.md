@@ -9,12 +9,12 @@
 - ### [Biblically Accurate Engie](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Biblically-Accurate-Engie)
 - ### [Monstrosity Engie](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Monstrosity-Engie)
 - ### [Hostile Engie](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Hostile-Engie)
-- ### DoomsDay
-- ### Super DoomsDay
-- ### The End
-- ### EngieGames
-- ### Mindscape Engie
-- ### The Real EngieGames
-- ### Shadow Shark Engie
-- ### Wormhole Engie
-- ### Punisher
+- ### [DoomsDay](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/DoomsDay-(Entity))
+- ### [Super DoomsDay](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Super-DoomsDay-(Entity))
+- ### [The End](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/The-End-(Entity))
+- ### [EngieGames](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/EngieGames)
+- ### [Mindscape Engie](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Mindscape-Engie)
+- ### [The Real EngieGames](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/The-Real-EngieGames)
+- ### [Shadow Shark Engie](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Shadow-Shark-Engie)
+- ### [Wormhole Engie](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Wormhole-Engie)
+- ### [Punisher](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Punisher)
