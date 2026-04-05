@@ -17,4 +17,5 @@
 - ### [The Real EngieGames](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/The-Real-EngieGames)
 - ### [Shadow Shark Engie](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Shadow-Shark-Engie)
 - ### [Wormhole Engie](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Wormhole-Engie)
+- ### [Distorted](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Distorted)
 - ### [Punisher](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Punisher)
