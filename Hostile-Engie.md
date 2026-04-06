@@ -9,7 +9,8 @@ Hostile Engie's are a hostile mob that can be found mainly in the overworld when
 <img width="480" height="270" alt="2026-04-05_20 10 04" src="https://github.com/user-attachments/assets/45c76828-509a-4251-8af3-2baf59bf3d0f" />
 
 ## Fun Fact:
-Out of all mobs in Engie's Chaos, Hostile Engie's never had a normal variant when added in originally. Including the fact that they do not look mad at all.2
+Out of all mobs in Engie's Chaos, Hostile Engie's never had a normal variant when added in originally.
+They also are the only mob to not look mad at all.2
 
 ## Notes:
 1. The equation for Hostile Engie's HP is 900 x (2.5 x [Mob Difficulty]), Nightmare equation is (900 x 2) x (2.5 x [Mob Difficulty]), Insanity equation is (900 x 3) x (2.5 x [Mob Difficulty])
