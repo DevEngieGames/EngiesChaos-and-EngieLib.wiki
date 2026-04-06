@@ -14,4 +14,4 @@ They also are the only mob to not look mad at all.2
 
 ## Notes:
 1. The equation for Hostile Engie's HP is 900 x (2.5 x [Mob Difficulty]), Nightmare equation is (900 x 2) x (2.5 x [Mob Difficulty]), Insanity equation is (900 x 3) x (2.5 x [Mob Difficulty])
-2. In the lore, the reason that this is the case is the original Engie(before becoming possessed) is watching the horror unfold. They however cannot control the body, this is due to a malevolent entity controlling their bodies movement. They can only watch, no screaming, nothing else.
+2. In the lore, the reason that this is the case is the original Engie is watching the horror unfold. They however cannot control the body, this is due to a malevolent entity controlling their bodies movement. They can only watch, no screaming, nothing else.
