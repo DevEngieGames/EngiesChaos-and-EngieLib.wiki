@@ -3,16 +3,10 @@ Biblically Accurate Engie's are a passive mob that can be found mainly in the ov
 
 ## In game screenshots.
 ### Normal
-(TBA)
-
-### Hostile
-(TBA)
+<img width="480" height="270" alt="2026-04-08_20 01 08" src="https://github.com/user-attachments/assets/421e8557-82a5-4bbe-8fdf-743037646e3e" />v
 
 ### April Fools week 2026
-(TBA)
-
-### April Fools week 2026 Hostile
-(TBA)
+<img width="480" height="270" alt="2026-04-05_20 00 17" src="https://github.com/user-attachments/assets/ddab8627-6505-49d2-83b0-84f7d2f586d3" />
 
 ## Notes:
 1. The equation for Biblically Accurate Engie's attack damage is 75 x (2.5 x [Mob Difficulty])
