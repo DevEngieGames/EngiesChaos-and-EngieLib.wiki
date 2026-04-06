@@ -3,10 +3,10 @@ Monstrosity Engie's are a hostile mob that can be found mainly in the Overworld 
 
 ## In game screenshots.
 ### Normal
-(TBA)
+<img width="480" height="270" alt="2026-04-08_20 07 06" src="https://github.com/user-attachments/assets/49114465-e916-418d-bd17-ec20fc747315" />
 
 ### April Fools week 2026
-(TBA)
+<img width="480" height="270" alt="2026-04-05_20 06 50" src="https://github.com/user-attachments/assets/f6edd3a0-6ff2-4f08-a4cb-03525fb480c3" />
 
 ## Notes:
-1. The equation for Outraged Engie's HP is 450 x (2.5 x [Mob Difficulty]), Nightmare equation is (450 x 2) x (2.5 x [Mob Difficulty]), Insanity equation is (450 x 3) x (2.5 x [Mob Difficulty])
+1. The equation for Monstrosity Engie's HP is 750 x (2.5 x [Mob Difficulty]), Nightmare equation is (750 x 2) x (2.5 x [Mob Difficulty]), Insanity equation is (750 x 3) x (2.5 x [Mob Difficulty])
