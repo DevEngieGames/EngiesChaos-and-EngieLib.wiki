@@ -3,10 +3,10 @@ DoomsDay (Entity)'s are a passive mob that can be found mainly in the overworld 
 
 ## In game screenshots.
 ### Normal
-(TBA)
+<img width="480" height="270" alt="2026-04-08_20 17 40" src="https://github.com/user-attachments/assets/01c370ac-87c5-4d56-92db-85cb77de534b" />
 
 ### April Fools week 2026
-(TBA)
+<img width="480" height="270" alt="2026-04-05_20 17 22" src="https://github.com/user-attachments/assets/2555fdb7-6769-4377-a441-69b0c213f87b" />
 
 ## Notes:
 1. DoomsDay (Entity)'s are NOT the only ones using a weapon to fight mobs with.
