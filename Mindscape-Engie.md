@@ -3,10 +3,10 @@ Mindscape Engie's are a *somewhat* rare mob to come across when playing on a wor
 
 ## In game screenshots.
 ### Normal
-(TBA)
+<img width="480" height="270" alt="2026-04-08_20 29 09" src="https://github.com/user-attachments/assets/e9f3eb0e-77bc-49d9-85fe-2b57144dfaf5" />
 
 ### April Fools week 2026
-(TBA)
+<img width="480" height="270" alt="2026-04-05_20 28 56" src="https://github.com/user-attachments/assets/537f28c5-c9c7-42d9-a72b-0fc983d8d8c2" />
 
 ## Notes:
 1. Go play Pressure when you can, it's a good ROBLOX game.
