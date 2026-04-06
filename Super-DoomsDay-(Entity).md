@@ -3,10 +3,10 @@ Super DoomsDay (Entity)'s are a hostile mob that can be found mainly in the over
 
 ## In game screenshots.
 ### Normal
-(TBA)
+<img width="480" height="270" alt="2026-04-08_20 21 30" src="https://github.com/user-attachments/assets/95c16b35-21a0-4dc0-b2aa-26c59c45f47a" />
 
 ### April Fools week 2026
-(TBA)
+<img width="480" height="270" alt="2026-04-05_20 21 00" src="https://github.com/user-attachments/assets/78d69367-91ae-4b06-9b6a-fd69eb003300" />
 
 ## Notes:
 1. Super DoomsDay (Entity)'s are NOT the only ones using a weapon to fight mobs with.
