@@ -3,10 +3,10 @@ The End (Entity)'s are a hostile mob that can be found mainly in the overworld w
 
 ## In game screenshots.
 ### Normal
-(TBA)
+<img width="480" height="270" alt="2026-04-08_20 24 26" src="https://github.com/user-attachments/assets/fac3be26-04d7-492a-93c8-c9ad6cb15ca3" />
 
 ### April Fools week 2026
-(TBA)
+<img width="480" height="270" alt="2026-04-05_20 24 11" src="https://github.com/user-attachments/assets/c97fbbcd-7d6b-4535-b111-973dbb630828" />
 
 ## Notes:
 1. The End (Entity)'s are NOT the only ones using a weapon to fight mobs with.
