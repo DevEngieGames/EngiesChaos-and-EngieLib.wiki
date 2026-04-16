@@ -18,6 +18,7 @@ Note 2: Death Sharkos still show up during April Fools(Who wouldn't want to miss
 
 ### Fun Fact
 I(EngieGames) actually use a previously unreleased Sharko for the Sharko models.
+
 Note: This is also a preview of what's going to be changed in v15.43.45 (Unreleased as of this edit.)
 
 <img width="646" height="418" alt="{C0125638-1598-4B13-A274-89C7A275A01B}" src="https://github.com/user-attachments/assets/41f6a099-5e19-4cc6-9de9-1f0a2345301d" />
