@@ -15,3 +15,8 @@ Note: There is no Original Epic Sharko so Epic Sharko does not show up here.
 Note 2: Death Sharkos still show up during April Fools(Who wouldn't want to miss them for a whole week? Not me(engiegames) of course.)
 
 <img width="480" height="270" alt="2026-04-03_10 48 46" src="https://github.com/user-attachments/assets/db1b6ea7-70d1-4c91-ae1f-e22f8773b9f4" />
+
+### Fun Fact
+I(EngieGames) actually use a previously unreleased Sharko for the Sharko models.
+
+<img width="646" height="418" alt="{C0125638-1598-4B13-A274-89C7A275A01B}" src="https://github.com/user-attachments/assets/41f6a099-5e19-4cc6-9de9-1f0a2345301d" />
