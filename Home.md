@@ -2,7 +2,7 @@
 ## Working pages.
 - ### [Mobs](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Mobs)
 ## Pages in progress.
-- ### None
+- ### [GameRules](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/GameRules)
 ## Planned pages.
 - ### Food
 - ### Tools
@@ -10,4 +10,3 @@
 - ### Essences
 - ### Blocks
 - ### Commands
-- ### GameRules
