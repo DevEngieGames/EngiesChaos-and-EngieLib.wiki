@@ -1,8 +1,8 @@
 # Welcome to the GameRules page of the Engie's Chaos wiki!
 ## GameRules:
 - ### [Detective/Lore Mode](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/Detective-Lore-Mode)
-- ### True Hardcore
-- ### True Hardcore Lives
+- ### [True Hardcore](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/True-Hardcore)
+- ### [True Hardcore Lives](https://github.com/DevEngieGames/EngiesChaos-and-EngieLib/wiki/True-Hardcore-Lives)
 - ### Doomsday Toggle
 - ### Super Doomsday Toggle
 - ### Extreme Doomsday Lightning
