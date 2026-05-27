@@ -1,0 +1,23 @@
+# Welcome to the GameRules page of the Engie's Chaos wiki!
+## GameRules:
+- ### Detective/Lore Mode
+- ### True Hardcore
+- ### True Hardcore Lives
+- ### Doomsday Toggle
+- ### Super Doomsday Toggle
+- ### Extreme Doomsday Lightning
+- ### Doomsday Sub Disaster Limit
+- ### True Hardcore Lives
+- ### Heavy Lightning
+- ### Extreme Lightning
+- ### Engie's Chaos Toggle
+- ### Enraged Zombies Toggle
+- ### True Throwback Toggle
+- ### One HP
+- ### Nightmare Difficulty
+- ### Insanity Difficulty
+- ### Apocalypse 1
+- ### Apocalypse 2
+- ### Apocalypse 3
+- ### EngiePoc
+- ### Ambience Mode
