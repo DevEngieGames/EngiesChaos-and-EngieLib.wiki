@@ -6,15 +6,15 @@ Tiger Sharkos(One of the almost rarest sharkos found in game) can be renamed if 
 ## In game screenshots.
 ### Regular
 
-TO BE ADDED SOON!!!
+<img width="480" height="270" alt="2026-06-24_15 29 13" src="https://github.com/user-attachments/assets/f0c7c6e1-8f80-4893-ae5b-ddd1b5836fdb" />
 
 ### Big/Death
 
-TO BE ADDED SOON!!
+<img width="480" height="270" alt="2026-06-24_15 31 26" src="https://github.com/user-attachments/assets/d074ebb6-b19e-4d3a-9bfe-99e47ba24366" />
 
 ### Extremely Rare
 
-<TBA>
+TO BE ADDED SOON!!
 
 ### April Fools
 Note: There is no Original Epic Sharko so Epic Sharko does not show up here.
