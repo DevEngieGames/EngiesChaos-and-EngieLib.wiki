@@ -34,4 +34,4 @@ Before 20.48.52 released, I(EngieGames) teased the new Extremely Rare Sharkos. H
 
 
 
-*The xEngie Sharko being called "Shiny Sharko" is a small reference to a friend who keeps calling it "Shiny Sharko. It is intentional.
+*The xEngie Sharko being called "Shiny Sharko" is a small reference to a friend who keeps calling it "Shiny Sharko". This is intentional.
