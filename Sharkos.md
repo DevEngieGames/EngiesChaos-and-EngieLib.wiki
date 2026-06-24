@@ -4,6 +4,9 @@ Sharkos are a 1 block tall creature that can be tamed. Sharkos come in multiple 
 
 Tiger Sharkos(One of the almost rarest sharkos found in game) can be renamed if they're not their April Fools variant to the following to have different looks; Toby, Louis, Buddy, Tiger, Marshal, Champ, Tony, Apollo, Atlas, Rocky, Techno, and Void.
 
+The Wormhole Sharko is a **1 in 690** chance each 10 seconds.
+The Glitch Sharko is a **1 in 1,250** chance each 10 seconds.
+The (xEngie/Shiny*) Sharko is a **1 in 2,500** chance each 10 seconds.
 ## In game screenshots.
 ### Regular
 
@@ -29,3 +32,4 @@ Before 20.48.52 released, I(EngieGames) teased the new Extremely Rare Sharkos. H
 
 <img width="256" height="256" alt="newengiepfplol" src="https://github.com/user-attachments/assets/73f69e3d-34eb-4574-b7ad-80edf0fc5962" />
 
+*The xEngie Sharko being called "Shiny Sharko" is a small reference to a friend who keeps calling it "Shiny Sharko. It is intentional.
