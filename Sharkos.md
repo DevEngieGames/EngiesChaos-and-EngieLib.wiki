@@ -7,11 +7,11 @@ Tiger Sharkos(One of the almost rarest sharkos found in game) can be renamed if 
 ### Regular
 Note: This was taken during testing phase of one of the versions hence the Dev Mode prompt.
 
-<TBA>
+TBA
 
 ### Big/Death
 
-<TBA>
+TBA
 
 ### Extremely Rare
 
