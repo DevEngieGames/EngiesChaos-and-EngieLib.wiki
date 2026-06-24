@@ -5,7 +5,6 @@ Tiger Sharkos(One of the almost rarest sharkos found in game) can be renamed if 
 
 ## In game screenshots.
 ### Regular
-Note: This was taken during testing phase of one of the versions hence the Dev Mode prompt.
 
 TO BE ADDED SOON!!!
 
