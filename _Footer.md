@@ -2,4 +2,5 @@
 
 ### Technoblade Never Dies by the way.
 
-<img width="111" height="111" alt="my current pfp" src="https://github.com/user-attachments/assets/7be11e1a-5d99-4a0a-8069-0ac609b2c5d2" />
+<img width="256" height="256" alt="newengiepfplol" src="https://github.com/user-attachments/assets/ba91764a-04cd-4985-82eb-72e1c06557b1" />
+
