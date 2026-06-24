@@ -1,3 +1,4 @@
+
 ## Description.
 Sharkos are a 1 block tall creature that can be tamed. Sharkos come in multiple variants ranging from a Light Blue to Smokey Grey with Yellow and Red gradients. Sharkos are passive towards the player unless attacked. Sharkos only attack mobs upon being tamed AND are standing. Sharkos are a mix breed of Shark, Cat, Dog, and Fox which is also replicated in game except for the Fox portion, it comes from the lore.
 
@@ -14,7 +15,7 @@ Tiger Sharkos(One of the almost rarest sharkos found in game) can be renamed if 
 
 ### Extremely Rare
 
-TO BE ADDED SOON!!
+<img width="480" height="270" alt="2026-06-24_16 39 19" src="https://github.com/user-attachments/assets/e1a40710-3be9-4757-b79e-2a7d8ca97f06" />
 
 ### April Fools
 Note: There is no Original Epic Sharko so Epic Sharko does not show up here.
